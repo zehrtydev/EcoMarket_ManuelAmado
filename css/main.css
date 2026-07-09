@@ -1,1 +1,113 @@
-/* main.css - Variables, reset y tipografía base */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@400;600;700&display=swap');
+
+/* ==========================================================================
+   Variables CSS (Design Tokens)
+   ========================================================================== */
+:root {
+  /* Paleta de colores principal (Light Mode) */
+  --color-primary: #2ecc71;
+  --color-primary-dark: #27ae60;
+  --color-background: #f5f5dc; /* Beige claro base */
+  
+  /* Neutros */
+  --color-surface: #ffffff; /* Para tarjetas y fondos de contenedor */
+  --color-text-main: #0f172a;
+  --color-text-muted: #64748b;
+  --color-border: #e2e8f0;
+
+  /* Tipografía */
+  --font-serif: 'Playfair Display', serif;
+  --font-sans: 'Inter', sans-serif;
+
+  /* Escala tipográfica */
+  --font-size-base: 1rem;
+  --font-size-lg: 1.25rem;
+  --font-size-xl: 1.5rem;
+  --font-size-2xl: 2rem;
+  --font-size-3xl: 3rem;
+
+  /* Espaciado base */
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+  --spacing-xl: 2rem;
+  --spacing-2xl: 3rem;
+  
+  /* Transiciones y Sombras base */
+  --transition-base: 0.3s ease;
+  --shadow-base: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+/* Modo oscuro (Se activará automáticamente por sistema o mediante un checkbox con ID dark-mode-toggle) */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-background: #111827; /* Gris muy oscuro */
+    --color-surface: #1f2937; /* Gris oscuro para tarjetas */
+    --color-text-main: #f8fafc;
+    --color-text-muted: #94a3b8;
+    --color-border: #334155;
+  }
+}
+
+:root:has(#dark-mode-toggle:checked) {
+  --color-background: #111827;
+  --color-surface: #1f2937;
+  --color-text-main: #f8fafc;
+  --color-text-muted: #94a3b8;
+  --color-border: #334155;
+}
+
+/* ==========================================================================
+   Reset CSS
+   ========================================================================== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-background);
+  color: var(--color-text-main);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color var(--transition-base), color var(--transition-base);
+}
+
+/* ==========================================================================
+   Tipografía base global
+   ========================================================================== */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif);
+  color: var(--color-text-main);
+  line-height: 1.2;
+  font-weight: 600;
+  transition: color var(--transition-base);
+}
+
+h1 { font-size: var(--font-size-3xl); }
+h2 { font-size: var(--font-size-2xl); }
+h3 { font-size: var(--font-size-xl); }
+
+/* ==========================================================================
+   Elementos básicos
+   ========================================================================== */
+ul, ol {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: color var(--transition-base);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
