@@ -423,3 +423,106 @@ main {
     padding: var(--spacing-xl);
   }
 }
+
+/* ==========================================================================
+   Catalog Layout (Phase 6)
+   ========================================================================== */
+.catalog-layout {
+  padding: var(--spacing-xl) 0;
+  background-color: var(--color-background);
+}
+
+.catalog-container {
+  width: 100%;
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: 0 var(--container-padding);
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: var(--spacing-xl);
+  align-items: start;
+}
+
+/* Sidebar */
+.catalog-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+  position: sticky;
+  top: 100px; /* Below the header */
+}
+
+/* Main Area */
+.catalog-main {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+}
+
+/* Catalog Header */
+.catalog-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: var(--spacing-md);
+  padding-bottom: var(--spacing-md);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.catalog-header__title-area {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.catalog-title {
+  font-family: var(--font-serif);
+  font-size: 2.2rem;
+  color: var(--color-text-main);
+  line-height: 1.1;
+}
+
+.catalog-subtitle {
+  font-size: 0.95rem;
+  color: var(--color-text-muted);
+}
+
+.catalog-header__actions {
+  display: flex;
+  gap: var(--spacing-sm);
+  align-items: center;
+}
+
+/* Grid Layout for Products */
+.catalog-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--spacing-md);
+}
+
+/* Pagination container */
+.pagination {
+  margin-top: var(--spacing-xl);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* Responsive fixes for Catalog (Full responsive handled in Phase 7) */
+@media (max-width: 1200px) {
+  .catalog-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 992px) {
+  .catalog-container {
+    grid-template-columns: 240px 1fr;
+    gap: var(--spacing-md);
+  }
+  .catalog-title {
+    font-size: 1.8rem;
+  }
+}
+
