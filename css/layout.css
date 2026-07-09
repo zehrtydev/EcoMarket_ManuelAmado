@@ -216,3 +216,210 @@ main {
     gap: var(--spacing-xl);
   }
 }
+
+/* ==========================================================================
+   HOME — Hero
+   ========================================================================== */
+.hero {
+  position: relative;
+  min-height: 520px;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+}
+
+.hero-image-placeholder {
+  position: absolute;
+  inset: 0;
+  background-color: #2d4a2d; /* Verde oscuro bosque — reemplazar con img */
+  z-index: 0;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, rgba(0,0,0,0.65) 45%, rgba(0,0,0,0.1) 100%);
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  padding: var(--spacing-2xl) var(--spacing-lg);
+  padding-bottom: 4rem;
+}
+
+.hero-badge {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(255,255,255,0.3);
+  color: #fff;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  padding: 0.3rem 0.9rem;
+  border-radius: 999px;
+  margin-bottom: var(--spacing-md);
+}
+
+.hero-title {
+  font-family: var(--font-serif);
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  color: #fff;
+  line-height: 1.1;
+  margin-bottom: var(--spacing-md);
+}
+
+.hero-title em {
+  font-style: italic;
+  color: var(--color-primary);
+}
+
+.hero-subtitle {
+  color: rgba(255,255,255,0.85);
+  font-size: 1rem;
+  line-height: 1.7;
+  max-width: 440px;
+  margin-bottom: var(--spacing-xl);
+}
+
+.hero-ctas {
+  display: flex;
+  gap: var(--spacing-md);
+  flex-wrap: wrap;
+}
+
+/* ==========================================================================
+   HOME — Category Pills
+   ========================================================================== */
+.categories-section {
+  border-bottom: 1px solid var(--color-border);
+  background-color: var(--color-surface);
+}
+
+.categories-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: var(--spacing-md) var(--spacing-lg);
+  display: flex;
+  gap: var(--spacing-sm);
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.categories-container::-webkit-scrollbar {
+  display: none;
+}
+
+/* ==========================================================================
+   HOME — Featured Finds
+   ========================================================================== */
+.featured-section {
+  padding: var(--spacing-2xl) 0;
+}
+
+.section-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--spacing-lg);
+}
+
+.section-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-bottom: var(--spacing-xl);
+  gap: var(--spacing-md);
+}
+
+.section-title {
+  font-size: var(--font-size-2xl);
+  margin-bottom: 0.3rem;
+}
+
+.section-subtitle {
+  color: var(--color-text-muted);
+  font-size: 0.95rem;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-lg);
+}
+
+@media (max-width: 1024px) {
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .products-grid {
+    grid-template-columns: 1fr;
+  }
+  .section-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .hero {
+    min-height: 420px;
+    align-items: flex-start;
+  }
+  .hero-content {
+    padding-top: 3rem;
+  }
+}
+
+/* ==========================================================================
+   HOME — Newsletter
+   ========================================================================== */
+.newsletter-section {
+  padding: var(--spacing-2xl) var(--spacing-lg);
+}
+
+.newsletter-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  background-color: var(--color-primary);
+  border-radius: 1.5rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  overflow: hidden;
+  min-height: 320px;
+}
+
+.newsletter-content {
+  padding: var(--spacing-2xl) var(--spacing-2xl);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: var(--spacing-md);
+}
+
+.newsletter-image-wrapper {
+  position: relative;
+}
+
+.newsletter-image-placeholder {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0,0,0,0.15);
+  border-radius: 0 1.5rem 1.5rem 0;
+}
+
+@media (max-width: 768px) {
+  .newsletter-container {
+    grid-template-columns: 1fr;
+  }
+  .newsletter-image-wrapper {
+    display: none;
+  }
+  .newsletter-content {
+    padding: var(--spacing-xl);
+  }
+}
