@@ -29,3 +29,318 @@
 svg {
   flex-shrink: 0;
 }
+
+/* ==========================================================================
+   Botones Globales
+   ========================================================================== */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.7rem 1.5rem;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: all var(--transition-base);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.btn-primary {
+  background-color: var(--color-primary);
+  color: #fff;
+  border-color: var(--color-primary);
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: var(--color-primary-dark);
+  border-color: var(--color-primary-dark);
+  outline: none;
+}
+
+.btn-ghost {
+  background-color: rgba(255,255,255,0.15);
+  color: #fff;
+  border-color: rgba(255,255,255,0.5);
+  backdrop-filter: blur(4px);
+}
+
+.btn-ghost:hover,
+.btn-ghost:focus {
+  background-color: rgba(255,255,255,0.25);
+  border-color: #fff;
+  outline: none;
+}
+
+/* ==========================================================================
+   Category Pill
+   ========================================================================== */
+.category-pill {
+  padding: 0.45rem 1.1rem;
+  border-radius: 999px;
+  border: 1.5px solid var(--color-border);
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--color-text-main);
+  background: transparent;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all var(--transition-base);
+}
+
+.category-pill:hover,
+.category-pill:focus {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+  outline: none;
+}
+
+.category-pill.active {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: #fff;
+}
+
+/* ==========================================================================
+   View All Link
+   ========================================================================== */
+.view-all-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  color: var(--color-primary);
+  font-weight: 600;
+  font-size: 0.95rem;
+  white-space: nowrap;
+  transition: gap var(--transition-base);
+}
+
+.view-all-link:hover {
+  gap: 0.6rem;
+}
+
+/* ==========================================================================
+   Product Card
+   ========================================================================== */
+.product-card {
+  background-color: var(--color-surface);
+  border-radius: 1rem;
+  border: 1px solid var(--color-border);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform var(--transition-base), box-shadow var(--transition-base), border-color var(--transition-base);
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(0,0,0,0.1);
+  border-color: var(--color-primary);
+}
+
+.product-card__image-wrapper {
+  position: relative;
+  overflow: hidden;
+}
+
+.product-card__image-placeholder {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  display: block;
+  transition: transform var(--transition-base);
+}
+
+.product-card:hover .product-card__image-placeholder {
+  transform: scale(1.04);
+}
+
+/* Badges */
+.product-badge {
+  position: absolute;
+  top: 0.75rem;
+  left: 0.75rem;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+}
+
+.badge--bestseller {
+  background-color: #f59e0b;
+  color: #fff;
+}
+
+.badge--bpafree {
+  background-color: #3b82f6;
+  color: #fff;
+}
+
+.badge--plasticfree {
+  background-color: var(--color-primary);
+  color: #fff;
+}
+
+/* Favorite Button */
+.favorite-btn {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  background-color: rgba(255,255,255,0.9);
+  border: none;
+  border-radius: 50%;
+  width: 34px;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: var(--color-text-muted);
+  transition: all var(--transition-base);
+  box-shadow: 0 1px 4px rgba(0,0,0,0.15);
+}
+
+.favorite-btn:hover,
+.favorite-btn:focus {
+  color: #ef4444;
+  background-color: #fff;
+  transform: scale(1.1);
+  outline: none;
+}
+
+/* Card Body */
+.product-card__body {
+  padding: var(--spacing-md);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+  flex-grow: 1;
+}
+
+.product-card__info {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--spacing-sm);
+}
+
+.product-card__name {
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-text-main);
+}
+
+.product-card__price {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  white-space: nowrap;
+}
+
+.product-card__desc {
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  line-height: 1.5;
+  flex-grow: 1;
+}
+
+/* Add to Cart button */
+.btn-add-cart {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  width: 100%;
+  padding: 0.6rem;
+  border-radius: 0.5rem;
+  background: transparent;
+  border: 1.5px solid var(--color-border);
+  color: var(--color-text-main);
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  margin-top: auto;
+  transition: all var(--transition-base);
+}
+
+.btn-add-cart:hover,
+.btn-add-cart:focus {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: #fff;
+  outline: none;
+}
+
+/* ==========================================================================
+   Newsletter Form
+   ========================================================================== */
+.newsletter-title {
+  font-family: var(--font-serif);
+  font-size: clamp(1.5rem, 3vw, 2.2rem);
+  color: #fff;
+}
+
+.newsletter-text {
+  color: rgba(255,255,255,0.88);
+  font-size: 0.95rem;
+  line-height: 1.7;
+  max-width: 380px;
+}
+
+.newsletter-input-group {
+  display: flex;
+  gap: var(--spacing-sm);
+  flex-wrap: wrap;
+}
+
+.newsletter-input {
+  flex: 1;
+  min-width: 180px;
+  padding: 0.7rem 1.1rem;
+  border-radius: 999px;
+  border: none;
+  font-size: 0.95rem;
+  background: rgba(255,255,255,0.2);
+  color: #fff;
+  outline: none;
+  transition: background var(--transition-base);
+}
+
+.newsletter-input::placeholder {
+  color: rgba(255,255,255,0.65);
+}
+
+.newsletter-input:focus {
+  background: rgba(255,255,255,0.3);
+}
+
+.btn-newsletter-submit {
+  padding: 0.7rem 1.5rem;
+  border-radius: 999px;
+  border: none;
+  background: #fff;
+  color: var(--color-primary-dark);
+  font-weight: 700;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all var(--transition-base);
+}
+
+.btn-newsletter-submit:hover,
+.btn-newsletter-submit:focus {
+  background: var(--color-primary-dark);
+  color: #fff;
+  outline: none;
+}
+
+.newsletter-note {
+  font-size: 0.8rem;
+  color: rgba(255,255,255,0.6);
+  margin-top: 0.25rem;
+}
+
