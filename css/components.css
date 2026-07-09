@@ -424,4 +424,326 @@ svg {
   padding-left: 1.3rem;
 }
 
+/* ==========================================================================
+   Catalog Components (Phase 6)
+   ========================================================================== */
+
+/* ---------- Sidebar Widgets ---------- */
+.filter-widget {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 1rem;
+  padding: var(--spacing-lg);
+}
+
+.filter-widget__title {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: var(--spacing-md);
+  color: var(--color-text-main);
+}
+
+/* Custom Lists */
+.filter-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.custom-label {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  cursor: pointer;
+  font-size: 0.95rem;
+  color: var(--color-text-muted);
+  transition: color var(--transition-base);
+}
+
+.custom-label:hover {
+  color: var(--color-text-main);
+}
+
+/* Radio buttons (Categories) */
+.custom-box {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 1.5px solid var(--color-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all var(--transition-base);
+  position: relative;
+}
+
+.custom-radio:checked + .custom-label .custom-box {
+  background-color: #3b82f6; /* Blue as per mockup */
+  border-color: #3b82f6;
+}
+
+.custom-radio:checked + .custom-label .custom-box::after {
+  content: "";
+  width: 8px;
+  height: 4px;
+  border-left: 2px solid #fff;
+  border-bottom: 2px solid #fff;
+  transform: rotate(-45deg);
+  margin-top: -2px;
+}
+
+.custom-radio:checked + .custom-label {
+  color: var(--color-text-main);
+  font-weight: 500;
+}
+
+/* Price Range Slider (Static Simulation) */
+.price-range__labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  margin-bottom: 0.5rem;
+}
+
+.price-range__track {
+  width: 100%;
+  height: 4px;
+  background-color: var(--color-border);
+  border-radius: 2px;
+  position: relative;
+  margin-bottom: 1.5rem;
+}
+
+.price-range__fill {
+  position: absolute;
+  height: 100%;
+  background-color: #3b82f6;
+  border-radius: 2px;
+}
+
+.price-range__thumb {
+  width: 16px;
+  height: 16px;
+  background-color: #3b82f6;
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  cursor: grab;
+}
+
+.price-range__inputs {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.price-input-wrapper {
+  flex: 1;
+  position: relative;
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--color-border);
+  border-radius: 0.5rem;
+  padding: 0.35rem 0.5rem;
+}
+
+.currency-symbol {
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+}
+
+.price-input {
+  width: 100%;
+  border: none;
+  background: transparent;
+  outline: none;
+  font-family: inherit;
+  font-size: 0.9rem;
+  color: var(--color-text-main);
+  text-align: center;
+  -moz-appearance: textfield;
+}
+
+.price-input::-webkit-outer-spin-button,
+.price-input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Color Dots */
+.color-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  display: inline-block;
+  box-shadow: inset 0 0 0 1px rgba(0,0,0,0.1);
+}
+
+.dot-green { background-color: #4ade80; }
+.dot-blue { background-color: #60a5fa; }
+.dot-orange { background-color: #fb923c; }
+
+.custom-checkbox:checked + .custom-label {
+  color: var(--color-text-main);
+  font-weight: 500;
+}
+
+.custom-checkbox:checked + .custom-label .color-dot {
+  box-shadow: 0 0 0 2px var(--color-surface), 0 0 0 4px var(--color-text-main);
+}
+
+/* ---------- Catalog Header & Search ---------- */
+.search-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.search-icon {
+  position: absolute;
+  left: 1rem;
+  color: var(--color-text-muted);
+}
+
+.search-input {
+  width: 260px;
+  padding: 0.65rem 1rem 0.65rem 2.5rem;
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  outline: none;
+  transition: border-color var(--transition-base), box-shadow var(--transition-base);
+}
+
+.search-input:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(46, 204, 113, 0.1);
+}
+
+.btn-filter-mobile {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  color: var(--color-text-main);
+  cursor: pointer;
+  transition: all var(--transition-base);
+}
+
+.btn-filter-mobile:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+/* ---------- Catalog Product Cards ---------- */
+.product-card--catalog {
+  /* Inherits from .product-card but overrides some body styles */
+}
+
+.product-card--catalog .product-card__body {
+  padding: var(--spacing-md);
+  gap: 0.35rem;
+}
+
+.product-card--catalog .product-card__name {
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+}
+
+.product-card--catalog .product-card__desc {
+  margin-bottom: var(--spacing-sm);
+}
+
+.product-card__footer {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-top: auto;
+}
+
+.btn-add-circular {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: none;
+  background-color: #2563eb; /* Blue as per mockup */
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all var(--transition-base);
+}
+
+.btn-add-circular:hover,
+.btn-add-circular:focus {
+  background-color: #1d4ed8;
+  transform: scale(1.05);
+}
+
+.btn-add-circular:active {
+  transform: scale(0.95);
+}
+
+/* Additional Catalog Badges */
+.badge--green { background-color: #10b981; color: #fff; }
+.badge--blue { background-color: #3b82f6; color: #fff; }
+.badge--orange { background-color: #f97316; color: #fff; }
+.badge--purple { background-color: #8b5cf6; color: #fff; }
+
+/* ---------- Pagination ---------- */
+.pagination__btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 0.5rem;
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: var(--color-text-main);
+  transition: all var(--transition-base);
+}
+
+.pagination__btn:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.pagination__link {
+  width: 40px;
+  height: 40px;
+  border-radius: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  color: var(--color-text-main);
+  font-weight: 500;
+  transition: all var(--transition-base);
+}
+
+.pagination__link:hover {
+  background-color: var(--color-border);
+}
+
+.pagination__link.active {
+  background-color: #2563eb;
+  color: #fff;
+}
+
+.pagination__ellipsis {
+  color: var(--color-text-muted);
+  padding: 0 0.25rem;
+}
 
