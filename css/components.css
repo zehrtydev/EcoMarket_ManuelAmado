@@ -1,1 +1,31 @@
-/* components.css - Estilos de componentes (Botones, Tarjetas, Formularios) */
+/* ==========================================================================
+   Botones de Acción (Header)
+   ========================================================================== */
+.action-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--color-text-main);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--spacing-sm);
+  border-radius: 50%;
+  transition: color var(--transition-base), background-color var(--transition-base);
+}
+
+.action-btn:hover,
+.action-btn:focus {
+  color: var(--color-primary);
+  background-color: var(--color-border);
+  outline: none;
+}
+
+.dark-mode-label {
+  cursor: pointer;
+}
+
+/* Iconos globales svg */
+svg {
+  flex-shrink: 0;
+}
