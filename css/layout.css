@@ -1,4 +1,4 @@
-﻿/* ==========================================================================
+/* ==========================================================================
    Estructura Global
    ========================================================================== */
 body {
@@ -827,7 +827,24 @@ main {
   /* Swap eco-commitment order on mobile: image before text */
   .commitment-image { order: -1; }
   .testimonials-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: 85% 85% 85%;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    padding-bottom: var(--spacing-md);
+    gap: var(--spacing-md);
+  }
+  .testimonial-card {
+    scroll-snap-align: center;
+  }
+  
+  /* Hide scrollbar for a cleaner look */
+  .testimonials-grid::-webkit-scrollbar {
+    display: none;
+  }
+  .testimonials-grid {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
   }
   .story-hero {
     height: 400px;
