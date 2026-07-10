@@ -1,4 +1,4 @@
-/* ==========================================================================
+﻿/* ==========================================================================
    Estructura Global
    ========================================================================== */
 body {
@@ -646,3 +646,198 @@ main {
   }
 }
 
+
+/* ==========================================================================
+   Our Story Page — Layout (Phase 8)
+   ========================================================================== */
+
+.story-container {
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: 0 var(--container-padding);
+}
+
+/* ---- Story Hero ---- */
+.story-hero {
+  position: relative;
+  height: 480px;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+}
+
+.story-hero__placeholder {
+  position: absolute;
+  inset: 0;
+  background-color: #2d4a3e;
+}
+
+.story-hero__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.72) 50%, rgba(0,0,0,0.2) 100%);
+  z-index: 1;
+}
+
+.story-hero__content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: var(--spacing-2xl) var(--container-padding);
+  text-align: center;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-md);
+}
+
+/* ---- Values Strip ---- */
+.values-strip {
+  padding: var(--spacing-2xl) 0;
+  background: var(--color-background);
+}
+
+.values-container {
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: 0 var(--container-padding);
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--spacing-lg);
+  text-align: center;
+}
+
+/* ---- Mission ---- */
+.mission-section {
+  padding: var(--spacing-2xl) 0;
+  background: var(--color-background);
+}
+
+.mission-section .story-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--spacing-2xl);
+  align-items: center;
+}
+
+/* ---- Eco-Commitment ---- */
+.commitment-section {
+  padding: var(--spacing-2xl) 0;
+  background: var(--color-background);
+}
+
+.commitment-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--spacing-2xl);
+  align-items: center;
+}
+
+/* ---- Testimonials ---- */
+.testimonials-section {
+  padding: var(--spacing-2xl) 0;
+  background: var(--color-background);
+}
+
+.testimonials-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: var(--spacing-xl);
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-md);
+}
+
+/* ---- Story Final CTA ---- */
+.story-final-cta {
+  padding: var(--spacing-2xl) 0;
+  background: var(--color-background);
+}
+
+.story-cta-inner {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-md);
+}
+
+/* ====================================================================
+   Contact Page — Layout (Phase 8)
+   ==================================================================== */
+
+.contact-page {
+  background: #f4f6f9;
+  min-height: 100vh;
+}
+
+/* Page Header */
+.contact-page-header {
+  padding: var(--spacing-2xl) 0 var(--spacing-xl);
+  background: #f4f6f9;
+}
+
+.contact-header-container {
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: 0 var(--container-padding);
+  text-align: center;
+}
+
+/* Main layout */
+.contact-layout {
+  padding-bottom: var(--spacing-2xl);
+}
+
+.contact-container {
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: 0 var(--container-padding);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--spacing-2xl);
+  align-items: start;
+}
+
+/* Contact Info column */
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+}
+
+/* ---- Responsive for Our Story ---- */
+@media (max-width: 768px) {
+  .values-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-md);
+  }
+  .mission-section .story-container,
+  .commitment-container {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-lg);
+  }
+  /* Swap eco-commitment order on mobile: image before text */
+  .commitment-image { order: -1; }
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+  }
+  .story-hero {
+    height: 400px;
+  }
+}
+
+/* ---- Responsive for Contact ---- */
+@media (max-width: 768px) {
+  .contact-container {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-lg);
+  }
+}
