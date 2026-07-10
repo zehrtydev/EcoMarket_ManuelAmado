@@ -509,7 +509,7 @@ main {
   gap: 0.5rem;
 }
 
-/* Responsive fixes for Catalog (Full responsive handled in Phase 7) */
+/* Responsive fixes for Catalog — Phase 7 */
 @media (max-width: 1200px) {
   .catalog-grid {
     grid-template-columns: repeat(3, 1fr);
@@ -523,6 +523,126 @@ main {
   }
   .catalog-title {
     font-size: 1.8rem;
+  }
+}
+
+/* ---- Tablet: sidebar hides, 2-col grid ---- */
+@media (max-width: 860px) {
+  .catalog-container {
+    grid-template-columns: 1fr;
+  }
+  .catalog-sidebar {
+    display: none;
+  }
+  .catalog-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  /* Show the mobile filter scroll bar */
+  .mobile-filters-scroll {
+    display: flex;
+  }
+  .catalog-header {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.75rem;
+  }
+  .catalog-header__actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .search-box {
+    width: 100%;
+  }
+  .search-input {
+    width: 100%;
+  }
+}
+
+/* ---- Mobile: 1-col grid, bottom nav ---- */
+@media (max-width: 600px) {
+  .catalog-layout {
+    padding: var(--spacing-md) 0 calc(var(--spacing-xl) + 70px);
+  }
+  .catalog-grid {
+    grid-template-columns: 1fr;
+  }
+  .catalog-header__title-area {
+    display: none; /* Replaced by inline subtitle on mobile */
+  }
+}
+
+/* ==========================================================================
+   Bottom Navigation (Mobile Only)
+   ========================================================================== */
+.bottom-nav {
+  display: none; /* Hidden on desktop */
+}
+
+@media (max-width: 860px) {
+  .bottom-nav {
+    display: flex;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    background-color: var(--color-surface);
+    border-top: 1px solid var(--color-border);
+    padding: 0.5rem 0;
+    justify-content: space-around;
+    align-items: center;
+  }
+  .bottom-nav__link {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.2rem;
+    text-decoration: none;
+    color: var(--color-text-muted);
+    font-size: 0.7rem;
+    font-weight: 500;
+    padding: 0.25rem 0.75rem;
+    border-radius: 0.5rem;
+    transition: color var(--transition-base);
+  }
+  .bottom-nav__link.active {
+    color: var(--color-primary);
+  }
+  .bottom-nav__link svg {
+    width: 22px;
+    height: 22px;
+  }
+}
+
+/* ---- Mobile filter pills scroll ---- */
+.mobile-filters-scroll {
+  display: none; /* Hidden on desktop — shown in media query above */
+  align-items: center;
+  gap: 0.5rem;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  padding-bottom: 2px;
+}
+
+.mobile-filters-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.mobile-categories-pills {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: nowrap;
+}
+
+/* Desktop-only filter button is hidden on mobile */
+.btn-filter-desktop-only {
+  display: flex;
+}
+
+@media (max-width: 860px) {
+  .btn-filter-desktop-only {
+    display: none;
   }
 }
 

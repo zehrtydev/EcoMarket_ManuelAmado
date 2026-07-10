@@ -747,3 +747,168 @@ svg {
   padding: 0 0.25rem;
 }
 
+/* ==========================================================================
+   Responsive Component Overrides — Phase 7
+   ========================================================================== */
+
+/* ---------- Mobile subtitle label (visible only on mobile) ---------- */
+.catalog-subtitle--mobile {
+  display: none;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-text-muted);
+  font-weight: 600;
+  padding: var(--spacing-sm) 0;
+}
+
+@media (max-width: 600px) {
+  .catalog-subtitle--mobile {
+    display: block;
+  }
+}
+
+/* ---------- Secondary checkbox (top-right of image on mobile) ---------- */
+.product-card__actions-mobile {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  z-index: 3;
+}
+
+.secondary-check-btn {
+  width: 26px;
+  height: 26px;
+  border-radius: 4px;
+  border: 2px solid rgba(255,255,255,0.8);
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all var(--transition-base);
+}
+
+.secondary-check-btn svg {
+  width: 14px;
+  height: 14px;
+  opacity: 0;
+  transition: opacity var(--transition-base);
+}
+
+.secondary-checkbox:checked + .secondary-check-btn {
+  background: #3b82f6;
+  border-color: #3b82f6;
+}
+
+.secondary-checkbox:checked + .secondary-check-btn svg {
+  opacity: 1;
+}
+
+/* ---------- Badge: Desktop (solid) / Mobile (pill with dot) ---------- */
+.badge-dot {
+  display: none; /* Hidden on desktop */
+}
+
+@media (max-width: 860px) {
+  /* Convert badges to pill style */
+  .product-card--catalog .product-badge {
+    background: rgba(255,255,255,0.95) !important;
+    color: #1a1a1a !important;
+    font-size: 0.72rem;
+    font-weight: 600;
+    padding: 0.2rem 0.6rem;
+    border-radius: 999px;
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+  }
+
+  .product-card--catalog .badge-dot {
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+
+  .product-card--catalog .badge--green .badge-dot { background-color: #10b981; }
+  .product-card--catalog .badge--blue .badge-dot  { background-color: #3b82f6; }
+  .product-card--catalog .badge--orange .badge-dot { background-color: #f97316; }
+  .product-card--catalog .badge--purple .badge-dot { background-color: #8b5cf6; }
+}
+
+/* ---------- "Add to Cart" button: Desktop (circle +) / Mobile (pill text) ---------- */
+.btn-add-text {
+  display: none; /* Hidden on desktop */
+}
+
+@media (max-width: 860px) {
+  .btn-add-circular {
+    width: auto;
+    height: auto;
+    border-radius: 999px;
+    padding: 0.5rem 1rem;
+    font-family: inherit;
+    font-size: 0.85rem;
+    font-weight: 600;
+    background-color: #eff6ff; /* Light blue background */
+    color: #2563eb;            /* Blue text */
+    gap: 0.35rem;
+  }
+
+  .btn-add-icon {
+    display: none; /* Hide the + SVG on mobile */
+  }
+
+  .btn-add-text {
+    display: inline; /* Show the text on mobile */
+  }
+}
+
+/* ---------- Mobile product card layout ---------- */
+@media (max-width: 860px) {
+  .product-card--catalog {
+    display: flex;
+    flex-direction: column;
+    border-radius: 1rem;
+  }
+
+  .product-card--catalog .product-card__image-wrapper {
+    border-radius: 1rem 1rem 0 0;
+    overflow: hidden;
+    min-height: 200px;
+  }
+
+  .product-card--catalog .product-card__body {
+    padding: var(--spacing-md);
+  }
+
+  /* Keep price and button on same row */
+  .product-card--catalog .product-card__footer {
+    margin-top: 0.75rem;
+    align-items: center;
+  }
+
+  .product-card--catalog .product-card__price {
+    font-size: 1.3rem;
+    font-weight: 700;
+  }
+
+  /* Heartfavorite: move next to secondary checkbox neatly */
+  .product-card--catalog .favorite-btn {
+    position: absolute;
+    top: 0.75rem;
+    right: 2.75rem; /* Shift left to make space for the secondary checkbox */
+  }
+}
+
+/* Tablet 2-col: image taller */
+@media (max-width: 860px) and (min-width: 601px) {
+  .product-card--catalog .product-card__image-wrapper {
+    min-height: 240px;
+  }
+}
+
+
