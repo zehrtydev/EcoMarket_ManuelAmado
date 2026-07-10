@@ -32,6 +32,10 @@
   --spacing-lg: 1.5rem;
   --spacing-xl: 2rem;
   --spacing-2xl: 3rem;
+
+  /* Layout */
+  --container-width: 1200px;
+  --container-padding: 1.5rem;
   
   /* Transiciones y Sombras base */
   --transition-base: 0.3s ease;
@@ -56,6 +60,29 @@
   --color-text-muted: #94a3b8;
   --color-border: #334155;
 }
+
+/* Dark mode — page-specific overrides */
+@media (prefers-color-scheme: dark) {
+  .contact-page,
+  .contact-page-header { background: #0f172a; }
+  .story-tag { background: #1e3a5f; color: #60a5fa; }
+  .story-tag--green { background: #14532d; color: #4ade80; }
+  .testimonial-card--yellow { background: #292414; border-color: #78350f; }
+  .form-input, .form-textarea { background: #111827; border-color: #334155; color: #f8fafc; }
+  .value-icon-wrap { background: #1e3a5f; }
+  .contact-card { background: #1f2937; border-color: #334155; }
+}
+
+:root:has(#dark-mode-toggle:checked) .contact-page,
+:root:has(#dark-mode-toggle:checked) .contact-page-header { background: #0f172a; }
+:root:has(#dark-mode-toggle:checked) .story-tag { background: #1e3a5f; color: #60a5fa; }
+:root:has(#dark-mode-toggle:checked) .story-tag--green { background: #14532d; color: #4ade80; }
+:root:has(#dark-mode-toggle:checked) .testimonial-card--yellow { background: #292414; border-color: #78350f; }
+:root:has(#dark-mode-toggle:checked) .form-input,
+:root:has(#dark-mode-toggle:checked) .form-textarea { background: #111827; border-color: #334155; color: #f8fafc; }
+:root:has(#dark-mode-toggle:checked) .value-icon-wrap { background: #1e3a5f; }
+:root:has(#dark-mode-toggle:checked) .contact-card { background: #1f2937; border-color: #334155; }
+
 
 /* ==========================================================================
    Reset CSS

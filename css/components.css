@@ -1,4 +1,4 @@
-﻿/* ==========================================================================
+/* ==========================================================================
    Botones de Acción (Header)
    ========================================================================== */
 .action-btn {
@@ -1278,6 +1278,18 @@ svg {
 .form-textarea:focus {
   border-color: #3b82f6;
   box-shadow: 0 0 0 3px rgba(59,130,246,0.12);
+  outline: none;
+}
+
+/* Validation states (Phase 10) */
+.form-input:not(:placeholder-shown):valid,
+.form-textarea:not(:placeholder-shown):valid {
+  border-color: #22c55e;
+}
+
+.form-input:not(:placeholder-shown):invalid,
+.form-textarea:not(:placeholder-shown):invalid {
+  border-color: #ef4444;
 }
 
 .form-input::placeholder,
