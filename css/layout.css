@@ -231,7 +231,10 @@ main {
 .hero-image-placeholder {
   position: absolute;
   inset: 0;
+  width: 100%;
+  height: 100%;
   background-color: #2d4a2d; /* Verde oscuro bosque — reemplazar con img */
+  object-fit: cover;
   z-index: 0;
 }
 
@@ -408,7 +411,10 @@ main {
 .newsletter-image-placeholder {
   position: absolute;
   inset: 0;
+  width: 100%;
+  height: 100%;
   background-color: rgba(0,0,0,0.15);
+  object-fit: cover;
   border-radius: 0 1.5rem 1.5rem 0;
 }
 
