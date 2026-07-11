@@ -1361,6 +1361,7 @@ svg {
 
 /* ---- Map Placeholder ---- */
 .contact-map {
+  display: block;
   position: relative;
   border-radius: 1rem;
   overflow: hidden;
