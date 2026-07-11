@@ -1,4 +1,9 @@
-﻿# EcoMarket 🌿
+# EcoMarket 🌿
+
+<p align="left">
+  <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+</p>
 
 Bienvenido al repositorio de **EcoMarket**, un proyecto de frontend moderno enfocado en la sostenibilidad, diseñado con un enfoque "Mobile First" y construido utilizando estrictamente **HTML Semántico y CSS Puro** (cero JavaScript).
 
@@ -22,16 +27,20 @@ Bienvenido al repositorio de **EcoMarket**, un proyecto de frontend moderno enfo
 ```text
 EcoMarket_ManuelAmado/
 ├── css/
-│   ├── main.css         # Reset, Design Tokens (Light/Dark mode) y tipografía base
-│   ├── layout.css       # Estructuras globales (Grids, Header, Footer) y vistas principales
-│   ├── components.css   # Tarjetas, Botones, Formularios, Badges y utilidades
-│   └── animations.css   # Keyframes y utilidades de animación
+│   ├── main.css          # Reset, variables, tipografía
+│   ├── layout.css        # Header, Footer, Grid systems
+│   ├── components.css    # Cards, Botones, Inputs
+│   └── animations.css    # Keyframes y transiciones
+├── img/
+│   ├── products/
+│   ├── icons/
+│   └── hero/
 ├── views/
-│   ├── productos.html   # Catálogo con layout asimétrico (Sidebar + Grid)
-│   ├── sobre-nosotros.html # Historia de la marca (Testimonios y layout mixto)
-│   └── contacto.html    # Formulario de soporte e info de contacto
-├── index.html           # Página de inicio con Hero y productos destacados
-└── README.md
+│   ├── productos.html
+│   ├── sobre-nosotros.html
+│   └── contacto.html
+├── index.html            # Home
+└── README.md             # Documentación
 ```
 
 ## 🛠 Instalación y Visualización

@@ -65,23 +65,29 @@
 @media (prefers-color-scheme: dark) {
   .contact-page,
   .contact-page-header { background: #0f172a; }
-  .story-tag { background: #1e3a5f; color: #60a5fa; }
+  .story-tag { background: #14532d; color: #4ade80; }
   .story-tag--green { background: #14532d; color: #4ade80; }
   .testimonial-card--yellow { background: #292414; border-color: #78350f; }
   .form-input, .form-textarea { background: #111827; border-color: #334155; color: #f8fafc; }
-  .value-icon-wrap { background: #1e3a5f; }
+  .value-icon-wrap { background: #14532d; }
   .contact-card { background: #1f2937; border-color: #334155; }
+  .search-input { background: #111827; border-color: #334155; color: #f8fafc; }
+  .btn-story-cta { background: #1f2937; color: #f8fafc; }
+  .btn-story-cta:hover { background: #374151; color: #f8fafc; }
 }
 
 :root:has(#dark-mode-toggle:checked) .contact-page,
 :root:has(#dark-mode-toggle:checked) .contact-page-header { background: #0f172a; }
-:root:has(#dark-mode-toggle:checked) .story-tag { background: #1e3a5f; color: #60a5fa; }
+:root:has(#dark-mode-toggle:checked) .story-tag { background: #14532d; color: #4ade80; }
 :root:has(#dark-mode-toggle:checked) .story-tag--green { background: #14532d; color: #4ade80; }
 :root:has(#dark-mode-toggle:checked) .testimonial-card--yellow { background: #292414; border-color: #78350f; }
 :root:has(#dark-mode-toggle:checked) .form-input,
 :root:has(#dark-mode-toggle:checked) .form-textarea { background: #111827; border-color: #334155; color: #f8fafc; }
-:root:has(#dark-mode-toggle:checked) .value-icon-wrap { background: #1e3a5f; }
+:root:has(#dark-mode-toggle:checked) .value-icon-wrap { background: #14532d; }
 :root:has(#dark-mode-toggle:checked) .contact-card { background: #1f2937; border-color: #334155; }
+:root:has(#dark-mode-toggle:checked) .search-input { background: #111827; border-color: #334155; color: #f8fafc; }
+:root:has(#dark-mode-toggle:checked) .btn-story-cta { background: #1f2937; color: #f8fafc; }
+:root:has(#dark-mode-toggle:checked) .btn-story-cta:hover { background: #374151; color: #f8fafc; }
 
 
 /* ==========================================================================
@@ -138,3 +144,17 @@ img {
   height: auto;
   display: block;
 }
+
+/* Utilidad para ocultar visualmente elementos manteniendo la accesibilidad */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+

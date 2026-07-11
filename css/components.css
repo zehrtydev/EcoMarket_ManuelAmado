@@ -480,8 +480,8 @@ svg {
 }
 
 .custom-radio:checked + .custom-label .custom-box {
-  background-color: #3b82f6; /* Blue as per mockup */
-  border-color: #3b82f6;
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
 }
 
 .custom-radio:checked + .custom-label .custom-box::after {
@@ -520,14 +520,14 @@ svg {
 .price-range__fill {
   position: absolute;
   height: 100%;
-  background-color: #3b82f6;
+  background-color: var(--color-primary);
   border-radius: 2px;
 }
 
 .price-range__thumb {
   width: 16px;
   height: 16px;
-  background-color: #3b82f6;
+  background-color: var(--color-primary);
   border-radius: 50%;
   position: absolute;
   top: 50%;
@@ -675,7 +675,7 @@ svg {
   height: 36px;
   border-radius: 50%;
   border: none;
-  background-color: #2563eb; /* Blue as per mockup */
+  background-color: var(--color-primary);
   color: #fff;
   display: flex;
   align-items: center;
@@ -686,7 +686,7 @@ svg {
 
 .btn-add-circular:hover,
 .btn-add-circular:focus {
-  background-color: #1d4ed8;
+  background-color: var(--color-primary-dark);
   transform: scale(1.05);
 }
 
@@ -738,7 +738,7 @@ svg {
 }
 
 .pagination__link.active {
-  background-color: #2563eb;
+  background-color: var(--color-primary);
   color: #fff;
 }
 
@@ -770,10 +770,17 @@ svg {
 
 /* ---------- Secondary checkbox (top-right of image on mobile) ---------- */
 .product-card__actions-mobile {
-  position: absolute;
-  top: 0.75rem;
-  right: 0.75rem;
-  z-index: 3;
+  display: none;
+}
+
+@media (max-width: 860px) {
+  .product-card__actions-mobile {
+    display: block;
+    position: absolute;
+    top: 0.75rem;
+    right: 0.75rem;
+    z-index: 3;
+  }
 }
 
 .secondary-check-btn {
@@ -798,8 +805,8 @@ svg {
 }
 
 .secondary-checkbox:checked + .secondary-check-btn {
-  background: #3b82f6;
-  border-color: #3b82f6;
+  background: var(--color-primary);
+  border-color: var(--color-primary);
 }
 
 .secondary-checkbox:checked + .secondary-check-btn svg {
@@ -853,8 +860,8 @@ svg {
     font-family: inherit;
     font-size: 0.85rem;
     font-weight: 600;
-    background-color: #eff6ff; /* Light blue background */
-    color: #2563eb;            /* Blue text */
+    background-color: #f0fdf4; /* Light green background */
+    color: var(--color-primary);            /* Green text */
     gap: 0.35rem;
   }
 
@@ -961,7 +968,7 @@ svg {
   align-items: center;
   gap: 0.4rem;
   background: #fff;
-  color: var(--color-text-main);
+  color: #0f172a; /* Color oscuro fijo para evitar invisibilidad en modo oscuro */
   font-weight: 600;
   padding: 0.75rem 1.75rem;
   border-radius: 999px;
@@ -972,6 +979,7 @@ svg {
 
 .btn-story-cta:hover {
   background: #f0f0f0;
+  color: #0f172a;
   transform: translateY(-2px);
 }
 
@@ -987,8 +995,8 @@ svg {
   width: 64px;
   height: 64px;
   border-radius: 50%;
-  background: #eff6ff;
-  color: #3b82f6;
+  background: #f0fdf4;
+  color: var(--color-primary);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1014,8 +1022,8 @@ svg {
   font-size: 0.78rem;
   font-weight: 700;
   letter-spacing: 0.1em;
-  color: #3b82f6;
-  background: #eff6ff;
+  color: var(--color-primary);
+  background: #f0fdf4;
   padding: 0.3rem 0.8rem;
   border-radius: 999px;
   margin-bottom: var(--spacing-sm);
@@ -1030,7 +1038,7 @@ svg {
   display: inline-flex;
   align-items: center;
   gap: 0.3rem;
-  color: #3b82f6;
+  color: var(--color-primary);
   font-weight: 600;
   font-size: 0.95rem;
   text-decoration: none;
@@ -1172,9 +1180,18 @@ svg {
   background-color: #d1d5db;
 }
 
-.testimonial-avatar--1 { background: linear-gradient(135deg, #f9a8d4, #fb7185); }
-.testimonial-avatar--2 { background: linear-gradient(135deg, #93c5fd, #3b82f6); }
-.testimonial-avatar--3 { background: linear-gradient(135deg, #86efac, #22c55e); }
+.testimonial-avatar--1 {
+  background: url('../img/comments/sarah-jenkins.jpg') no-repeat center center;
+  background-size: cover;
+}
+.testimonial-avatar--2 {
+  background: url('../img/comments/mark-thomson.jpg') no-repeat center center;
+  background-size: cover;
+}
+.testimonial-avatar--3 {
+  background: url('../img/comments/elena-rodriguez.avif') no-repeat center center;
+  background-size: cover;
+}
 
 .testimonial-name {
   font-weight: 600;
@@ -1204,7 +1221,7 @@ svg {
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
-  background: #2563eb;
+  background: var(--color-primary);
   color: #fff;
   font-family: inherit;
   font-weight: 600;
@@ -1218,9 +1235,9 @@ svg {
 }
 
 .btn-cta-blue:hover {
-  background: #1d4ed8;
+  background: var(--color-primary-dark);
   transform: translateY(-2px);
-  box-shadow: 0 8px 20px rgba(37,99,235,0.35);
+  box-shadow: 0 8px 20px rgba(46,204,113,0.35);
 }
 
 /* ==========================================================================
@@ -1310,7 +1327,7 @@ svg {
 .btn-send {
   width: 100%;
   padding: 0.9rem;
-  background: #2563eb;
+  background: var(--color-primary);
   color: #fff;
   border: none;
   border-radius: 0.65rem;
@@ -1323,9 +1340,9 @@ svg {
 }
 
 .btn-send:hover {
-  background: #1d4ed8;
+  background: var(--color-primary-dark);
   transform: translateY(-2px);
-  box-shadow: 0 8px 20px rgba(37,99,235,0.3);
+  box-shadow: 0 8px 20px rgba(46,204,113,0.3);
 }
 
 .btn-send:active { transform: scale(0.98); }
@@ -1448,7 +1465,7 @@ svg {
 }
 
 .social-icon-btn:hover {
-  border-color: #3b82f6;
-  color: #3b82f6;
+  border-color: var(--color-primary);
+  color: var(--color-primary);
   transform: translateY(-2px);
 }
