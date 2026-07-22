@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vida Sostenible - Blog EcoMarket</title>
+    <meta name="description" content="Artículos, guías y consejos sobre sostenibilidad, cero residuos, moda ética y hogar ecológico en el blog de EcoMarket.">
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/layout.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/animations.css">
+    <link rel="stylesheet" href="../css/blog.css">
+</head>
+
+<body>
+    <input type="checkbox" id="dark-mode-toggle" class="sr-only" style="display: none;">
+    
+    <!-- ======= SITE HEADER ======= -->
+    <header class="site-header">
+        <div class="header-container">
+            <a href="../index.html" class="brand">
+                <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="icon-leaf">
+                    <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
+                    <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+                </svg>
+                <span>EcoMarket</span>
+            </a>
+            <input type="checkbox" id="menu-toggle" class="menu-toggle-checkbox">
+            <label for="menu-toggle" class="menu-toggle-label" aria-label="Abrir menú de navegación">
+                <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="icon-menu">
+                    <line x1="4" x2="20" y1="12" y2="12" />
+                    <line x1="4" x2="20" y1="6" y2="6" />
+                    <line x1="4" x2="20" y1="18" y2="18" />
+                </svg>
+            </label>
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li><a href="../index.html" class="nav-link">Inicio</a></li>
+                    <li><a href="productos.html" class="nav-link">Productos</a></li>
+                    <li><a href="sobre-nosotros.html" class="nav-link">Nosotros</a></li>
+                    <li><a href="blog.html" class="nav-link active">Blog</a></li>
+                    <li><a href="contacto.html" class="nav-link">Contacto</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button class="action-btn" aria-label="Buscar">
+                    <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8" />
+                        <path d="m21 21-4.3-4.3" />
+                    </svg>
+                </button>
+                <button class="action-btn" aria-label="Carrito">
+                    <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <circle cx="8" cy="21" r="1" />
+                        <circle cx="19" cy="21" r="1" />
+                        <path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12" />
+                    </svg>
+                </button>
+                <label class="action-btn dark-mode-label" for="dark-mode-toggle" aria-label="Modo Oscuro">
+                    <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+                    </svg>
+                </label>
+            </div>
+        </div>
+    </header>
+
+    <!-- ======= MAIN CONTENT ======= -->
+    <main>
+        <!-- Blog Hero Section -->
+        <section class="blog-hero">
+            <span class="blog-hero__eyebrow">OUR EDITORIAL</span>
+            <h1 class="blog-hero__title">Vida Sostenible</h1>
+            <p class="blog-hero__subtitle">
+                Explora nuestra colección de artículos, guías y reflexiones dedicadas a ayudarte a llevar un estilo de vida más verde y consciente. Pequeños pasos para un gran impacto positivo.
+            </p>
+        </section>
+
+        <!-- Blog Articles List Section -->
+        <section class="blog-list-section">
+            <div class="blog-container">
+                <div class="blog-list">
+
+                    <!-- Article Card 1 -->
+                    <article class="blog-card" id="blog-card-1">
+                        <figure class="blog-card__image-wrapper">
+                            <img src="../img/blog/articulo-1-cover.jpg"
+                                alt="Cesta con frascos de vidrio reutilizables y cepillos de madera para una cocina sin residuos"
+                                class="blog-card__image" loading="lazy">
+                        </figure>
+                        <div class="blog-card__content">
+                            <div class="blog-card__meta">
+                                <span class="badge-category">CERO RESIDUOS</span>
+                                <span class="meta-separator">•</span>
+                                <time datetime="2024-10-12">12 de Octubre, 2024</time>
+                            </div>
+                            <h2 class="blog-card__title">
+                                <a href="blog-articulo-1.html">Reducción de residuos en el hogar: guía práctica</a>
+                            </h2>
+                            <p class="blog-card__excerpt">
+                                Empieza tu camino hacia un estilo de vida cero residuos con consejos sencillos y aplicables. Desde compostaje doméstico hasta compras a granel sin plásticos desechables.
+                            </p>
+                            <a href="blog-articulo-1.html" class="read-more-link">
+                                Leer más
+                                <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                    class="arrow">
+                                    <path d="M5 12h14" />
+                                    <path d="m12 5 7 7-7 7" />
+                                </svg>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Article Card 2 -->
+                    <article class="blog-card" id="blog-card-2">
+                        <figure class="blog-card__image-wrapper">
+                            <img src="../img/blog/articulo-2-cover.jpg"
+                                alt="Armario cápsula sostenible con prendas neutras de lino colgadas en perchas de madera"
+                                class="blog-card__image" loading="lazy">
+                        </figure>
+                        <div class="blog-card__content">
+                            <div class="blog-card__meta">
+                                <span class="badge-category">MODA SOSTENIBLE</span>
+                                <span class="meta-separator">•</span>
+                                <time datetime="2024-09-28">28 de Septiembre, 2024</time>
+                            </div>
+                            <h2 class="blog-card__title">
+                                <a href="blog-articulo-2.html">Cómo armar un armario sostenible sin gastar de más</a>
+                            </h2>
+                            <p class="blog-card__excerpt">
+                                La moda rápida quedó atrás. Descubre cómo estructurar un armario duradero y versátil priorizando marcas éticas, telas naturales y el cuidado de tus prendas.
+                            </p>
+                            <a href="blog-articulo-2.html" class="read-more-link">
+                                Leer más
+                                <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                    class="arrow">
+                                    <path d="M5 12h14" />
+                                    <path d="m12 5 7 7-7 7" />
+                                </svg>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Article Card 3 -->
+                    <article class="blog-card" id="blog-card-3">
+                        <figure class="blog-card__image-wrapper">
+                            <img src="../img/blog/articulo-3-cover.jpg"
+                                alt="Abeja recolectando polen sobre una flor nativa silvestre en un jardín biodiverso"
+                                class="blog-card__image" loading="lazy">
+                        </figure>
+                        <div class="blog-card__content">
+                            <div class="blog-card__meta">
+                                <span class="badge-category">NATURALEZA</span>
+                                <span class="meta-separator">•</span>
+                                <time datetime="2024-09-15">15 de Septiembre, 2024</time>
+                            </div>
+                            <h2 class="blog-card__title">
+                                <a href="blog-articulo-3.html">Plantas nativas: por qué transforman tu jardín</a>
+                            </h2>
+                            <p class="blog-card__excerpt">
+                                Convierte tu jardín en un santuario natural para la fauna local. Exploramos las ventajas del paisajismo nativo, la atracción de polinizadores y el ahorro de agua.
+                            </p>
+                            <a href="blog-articulo-3.html" class="read-more-link">
+                                Leer más
+                                <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                    class="arrow">
+                                    <path d="M5 12h14" />
+                                    <path d="m12 5 7 7-7 7" />
+                                </svg>
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Article Card 4 -->
+                    <article class="blog-card" id="blog-card-4">
+                        <figure class="blog-card__image-wrapper">
+                            <img src="../img/blog/articulo-4-cover.jpg"
+                                alt="Productos ecológicos para el baño como cepillos de bambú y pastillas de jabón artesanal"
+                                class="blog-card__image" loading="lazy">
+                        </figure>
+                        <div class="blog-card__content">
+                            <div class="blog-card__meta">
+                                <span class="badge-category">RESEÑAS / HOGAR</span>
+                                <span class="meta-separator">•</span>
+                                <time datetime="2024-08-30">30 de Agosto, 2024</time>
+                            </div>
+                            <h2 class="blog-card__title">
+                                <a href="blog-articulo-4.html">Alternativas ecológicas para tu baño</a>
+                            </h2>
+                            <p class="blog-card__excerpt">
+                                Olvídate de los frascos plásticos y rastrillos desechables. Probamos los mejores productos sostenibles del mercado para renovar tu rutina diaria con impacto cero.
+                            </p>
+                            <a href="blog-articulo-4.html" class="read-more-link">
+                                Leer más
+                                <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                    class="arrow">
+                                    <path d="M5 12h14" />
+                                    <path d="m12 5 7 7-7 7" />
+                                </svg>
+                            </a>
+                        </div>
+                    </article>
+
+                </div>
+
+                <!-- Pagination Component -->
+                <nav class="pagination" aria-label="Paginación de blog">
+                    <a href="#" class="pagination-btn disabled" aria-label="Página anterior">&lt;</a>
+                    <a href="#" class="pagination-btn active" aria-current="page">1</a>
+                    <a href="#" class="pagination-btn">2</a>
+                    <a href="#" class="pagination-btn">3</a>
+                    <span class="pagination-ellipsis">...</span>
+                    <a href="#" class="pagination-btn" aria-label="Página siguiente">&gt;</a>
+                </nav>
+            </div>
+        </section>
+    </main>
+
+    <!-- ======= SITE FOOTER ======= -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-col branding-col">
+                <a href="../index.html" class="brand">
+                    <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" class="icon-leaf">
+                        <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
+                        <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+                    </svg>
+                    <span>EcoMarket</span>
+                </a>
+                <p class="footer-description">Sustainable living made simple. Join our mission to reduce waste and protect the planet.</p>
+            </div>
+            <div class="footer-col">
+                <h4 class="footer-heading">Shop</h4>
+                <ul class="footer-links">
+                    <li><a href="productos.html">All Products</a></li>
+                    <li><a href="productos.html#bamboo">Bamboo Essentials</a></li>
+                    <li><a href="productos.html#kitchen">Zero Waste Kitchen</a></li>
+                    <li><a href="productos.html#bath">Organic Bath</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4 class="footer-heading">Company</h4>
+                <ul class="footer-links">
+                    <li><a href="sobre-nosotros.html">Our Story</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="sobre-nosotros.html#mission">Mission & Values</a></li>
+                    <li><a href="sobre-nosotros.html#impact">Environmental Impact</a></li>
+                    <li><a href="#">Careers</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4 class="footer-heading">Support</h4>
+                <ul class="footer-links">
+                    <li><a href="contacto.html">Contact Us</a></li>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Shipping & Returns</a></li>
+                    <li><a href="#">Track Order</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 EcoMarket. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+
+</html>
